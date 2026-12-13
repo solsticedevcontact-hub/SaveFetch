@@ -5,7 +5,7 @@ on:
 jobs:
   build:
     strategy:
-      matrix: { os: [windows-latest, macos-latest, ubuntu-latest] }
+      matrix: { os: [windows-latest] }
     runs-on: ${{ matrix.os }}
     permissions: { contents: write }
     steps:
@@ -15,3 +15,4 @@ jobs:
       - run: npm install
       - run: npx electron-builder --publish always
         env: { GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
+
