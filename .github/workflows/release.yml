@@ -1,8 +1,8 @@
-$y = @'
 name: Build & Release
 on:
   push:
-    tags: ['v*']
+    tags:
+      - 'v*'
 jobs:
   build:
     runs-on: windows-latest
@@ -15,14 +15,8 @@ jobs:
           node-version: 20
       - run: npm install
       - run: npx electron-builder --publish never
+      - run: dir dist
       - uses: softprops/action-gh-release@v2
         with:
-          files: dist/SaveFetch-Setup.exe
+          files: dist/*.exe
           draft: false
-'@
-[IO.File]::WriteAllText((Resolve-Path .github\workflows\release.yml).Path, $y, (New-Object Text.UTF8Encoding $false))
-git add .
-git commit -m "auto-publish release"
-git push
-git tag v1.0.4
-git push origin v1.0.4
