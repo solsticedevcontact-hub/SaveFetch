@@ -1,8 +1,8 @@
-{
+﻿{
   "name": "raseef",
-  "productName": "رصيف",
+  "productName": "Ø±ØµÙŠÙ",
   "version": "1.0.0",
-  "description": "بحث وتحميل آمن للملفات مع تقييم أمان لكل مصدر",
+  "description": "Ø¨Ø­Ø« ÙˆØªØ­Ù…ÙŠÙ„ Ø¢Ù…Ù† Ù„Ù„Ù…Ù„ÙØ§Øª Ù…Ø¹ ØªÙ‚ÙŠÙŠÙ… Ø£Ù…Ø§Ù† Ù„ÙƒÙ„ Ù…ØµØ¯Ø±",
   "main": "main.js",
   "author": "YOUR_NAME",
   "license": "MIT",
@@ -15,6 +15,7 @@
     "win": { "target": "nsis" },
     "mac": { "target": "dmg" },
     "linux": { "target": "AppImage" },
-    "publish": { "provider": "github" }
+    "publish": { "provider": "github", "releaseType": "release" }
   }
 }
+
