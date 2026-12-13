@@ -1,7 +1,7 @@
 {
   "name": "raseef",
   "productName": "Ø±ØµÙŠÙ",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "description": "Ø¨Ø­Ø« ÙˆØªØ­Ù…ÙŠÙ„ Ø¢Ù…Ù† Ù„Ù„Ù…Ù„ÙØ§Øª Ù…Ø¹ ØªÙ‚ÙŠÙŠÙ… Ø£Ù…Ø§Ù† Ù„ÙƒÙ„ Ù…ØµØ¯Ø±",
   "main": "main.js",
   "author": "YOUR_NAME",
@@ -13,6 +13,7 @@
     "files": ["main.js", "preload.js", "src/**/*", "assets/**/*"],
     "directories": { "buildResources": "build" },
     "win": { "target": "nsis" },
+    "nsis": { "artifactName": "SaveFetch-Setup.exe", "oneClick": false, "allowToChangeInstallationDirectory": true },
     "mac": { "target": "dmg" },
     "linux": { "target": "AppImage" },
     "publish": { "provider": "github", "releaseType": "release" }
