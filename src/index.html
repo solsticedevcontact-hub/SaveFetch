@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src https: data:; style-src 'self'; script-src 'self'">
+<title>رصيف</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="../assets/logo.svg" alt="" width="34" height="34"><b>رصيف</b></div>
+  <nav class="cats" aria-label="الفئات">
+    <span class="lead">اختر الفئة</span>
+    <button data-cat="audio" class="on">صوتيات</button>
+    <button data-cat="video">فيديوهات</button>
+    <button data-cat="image">صور</button>
+    <button data-cat="game">ألعاب</button>
+  </nav>
+  <input id="q" type="search" placeholder="اكتب اسم الملف أو اللعبة…" autofocus>
+</header>
+<main>
+  <div class="legend"><span class="badge ok">مضمون</span><span class="badge safe">آمن</span><span class="badge warn">آمن نسبياً</span><span class="badge bad">غير آمن</span><small>النتائج مرتبة من الأكثر أماناً إلى الأقل</small></div>
+  <ul id="list"></ul>
+  <p id="state" class="state">اكتب ما تبحث عنه لتظهر النتائج هنا.</p>
+</main>
+<aside id="dl" aria-live="polite"></aside>
+<script src="app.js"></script>
+</body>
+</html>

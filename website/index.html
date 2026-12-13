@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رصيف — حمّل بأمان من مصادر موثوقة</title>
+<meta name="description" content="برنامج مجاني يبحث عن الصوتيات والفيديوهات والصور والألعاب ويعرض تقييم أمان كل مصدر قبل التحميل.">
+<link rel="icon" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0c1a22;--deck:#132733;--line:#24424f;--tx:#e8f1f2;--mut:#9ab3ba;--sea:#4fd1c0;--ok:#3ddc97;--safe:#5aa9ff;--warn:#f5b942;--bad:#ff6b6b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--tx);font:17px/1.8 "IBM Plex Sans Arabic",Tajawal,"Segoe UI",system-ui,sans-serif}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;gap:24px;padding:18px 0}nav b{font-size:22px;display:flex;gap:10px;align-items:center;margin-inline-end:auto}nav a{text-decoration:none;color:var(--mut)}
+.btn{display:inline-block;background:var(--sea);color:#06231f;padding:13px 30px;border-radius:12px;font-weight:700;text-decoration:none}
+.btn.ghost{background:none;color:var(--tx);border:1px solid var(--line)}.btn:hover{filter:brightness(1.1)}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center;padding:56px 0 80px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.25;margin:0 0 16px;font-weight:700}
+.hero p{color:var(--mut);max-width:30em;margin:0 0 28px}.cta{display:flex;gap:12px;flex-wrap:wrap}
+.win{background:var(--deck);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px #0008}
+.wb{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line)}.wb i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.wt{display:flex;gap:6px;padding:12px 14px;align-items:center;font-size:13px;flex-wrap:wrap}
+.chip{padding:3px 12px;border:1px solid var(--line);border-radius:99px}.chip.on{background:var(--sea);color:#06231f;border-color:var(--sea);font-weight:700}
+.sb{flex:1;min-width:90px;background:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 10px;color:var(--mut)}
+.mr{display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid var(--line);font-size:14px;line-height:1.5}
+.mr .th{width:38px;height:38px;border-radius:8px}.mr small{display:block;color:var(--mut);font-size:12px}
+.bd{padding:1px 10px;border-radius:6px;border:1px solid;font-size:12px;font-weight:700}
+.ok{color:var(--ok);background:#3ddc9718}.safe{color:var(--safe);background:#5aa9ff18}.warn{color:var(--warn);background:#f5b94218}.bad{color:var(--bad);background:#ff6b6b18}
+section{padding:72px 0;border-top:1px solid var(--line)}h2{font-size:32px;margin:0 0 12px}.sub{color:var(--mut);margin:0 0 36px;max-width:36em}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px}.feat h3{margin:0 0 6px;font-size:19px}.feat p{margin:0;color:var(--mut);font-size:16px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.shots figcaption{color:var(--mut);margin-top:10px;font-size:15px}.shots figure{margin:0}
+.scale{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600;font-size:18px}details p{color:var(--mut);margin:10px 0 0}
+footer{padding:40px 0;color:var(--mut);border-top:1px solid var(--line);font-size:14px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--sea);outline-offset:3px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}nav a.l{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b><img src="logo.svg" width="34" height="34" alt="">رصيف</b><a class="l" href="#features">المميزات</a><a class="l" href="#shots">لقطات</a><a class="l" href="#faq">الأسئلة الشائعة</a><a class="btn" href="https://github.com/YOUR_NAME/raseef/releases/latest">حمّل البرنامج</a></nav>
+<div class="hero">
+  <div>
+    <h1>ابحث، اعرف مدى أمانه، ثم حمّل.</h1>
+    <p>رصيف يبحث عن الصوتيات والفيديوهات والصور والألعاب في مصادر موثوقة، ويضع بجانب كل نتيجة شارة أمان واضحة. التحميل مباشر، بلا إعلانات ولا روابط توجيه.</p>
+    <div class="cta"><a class="btn" href="https://github.com/YOUR_NAME/raseef/releases/latest">تحميل لويندوز</a><a class="btn ghost" href="https://github.com/YOUR_NAME/raseef/releases/latest">macOS وLinux</a></div>
+  </div>
+  <div class="win" id="hero-mock" role="img" aria-label="واجهة البرنامج"></div>
+</div>
+</div>
+
+<section id="features"><div class="wrap">
+  <h2>ما الذي يفعله رصيف؟</h2><p class="sub">أربع فئات، شريط بحث واحد، وتقييم أمان لكل نتيجة.</p>
+  <div class="scale"><span class="bd ok">مضمون</span><span class="bd safe">آمن</span><span class="bd warn">آمن نسبياً</span><span class="bd bad">غير آمن</span></div>
+  <div class="feat">
+    <div><h3>المصادر الموثوقة أولاً</h3><p>تظهر النتائج الرسمية في الأعلى، والأقل موثوقية في الأسفل، فلا تضطر للتخمين.</p></div>
+    <div><h3>شارة أمان لكل نتيجة</h3><p>يُحسب التقييم من المصدر ونوع الملف وبروتوكول الاتصال.</p></div>
+    <div><h3>تفاصيل قبل التحميل</h3><p>صورة مصغرة وحجم الملف ومصدره، لتقرر قبل أن تبدأ.</p></div>
+    <div><h3>تحميل مباشر</h3><p>زر واحد يبدأ التحميل فوراً. لا نوافذ منبثقة ولا صفحات انتظار.</p></div>
+  </div>
+</div></section>
+
+<section id="shots"><div class="wrap">
+  <h2>من الداخل</h2><p class="sub">الواجهة نفسها في ثلاث فئات.</p>
+  <div class="shots" id="shots"></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>الأسئلة الشائعة</h2><p class="sub">عن طريقة العمل والأمان.</p>
+  <details><summary>كيف يقرر البرنامج مستوى الأمان؟</summary><p>يعتمد على موثوقية المصدر، وعلى امتداد الملف (الملفات التنفيذية تُخفَّض)، وعلى استخدام HTTPS. هو تقييم استدلالي وليس فحص فيروسات.</p></details>
+  <details><summary>هل «مضمون» تعني أن الملف خالٍ من الفيروسات؟</summary><p>تعني أن المصدر رسمي ومعروف. ننصح بفحص أي ملف تنفيذي أو لعبة بأداة حماية قبل تشغيله.</p></details>
+  <details><summary>من أين تأتي النتائج؟</summary><p>من مصادر ذات واجهات رسمية مثل Wikimedia Commons وInternet Archive وOpenverse، ويمكن إضافة مصادر أخرى لأن الكود مفتوح.</p></details>
+  <details><summary>هل يعرض البرنامج إعلانات؟</summary><p>لا. التحميل يبدأ مباشرة من رابط الملف، دون صفحات وسيطة.</p></details>
+  <details><summary>هل هو مجاني؟</summary><p>نعم، مجاني ومفتوح المصدر على GitHub.</p></details>
+</div></section>
+
+<section><div class="wrap" style="text-align:center">
+  <h2>جاهز للتجربة؟</h2><p class="sub" style="margin-inline:auto">النسخة الأحدث متاحة دائماً على صفحة الإصدارات.</p>
+  <a class="btn" href="https://github.com/YOUR_NAME/raseef/releases/latest">حمّل رصيف</a>
+</div></section>
+<footer><div class="wrap">رصيف — مشروع مفتوح المصدر. احترم حقوق الملكية وشروط كل مصدر.</div></footer>
+
+<script>
+const D={
+ audio:['صوتيات',[['Rain on a tin roof.flac','Wikimedia Commons · 6.2 م.ب','ok','مضمون'],['Morning birds ambience','Internet Archive · 14.8 م.ب','safe','آمن'],['Street piano take 3','Openverse · موقع غير معروف','warn','آمن نسبياً']]],
+ image:['صور',[['Cairo skyline at dusk.jpg','Wikimedia Commons · 3.4 م.ب','ok','مضمون'],['Desert road','Openverse · Flickr · 2.1 م.ب','safe','آمن'],['Old market','Openverse · مضيف غير معروف','warn','آمن نسبياً']]],
+ game:['ألعاب',[['Classic Chess (1985)','Internet Archive · 1.2 م.ب','warn','آمن نسبياً'],['Retro Racer demo','Internet Archive · 38 م.ب','warn','آمن نسبياً'],['patch_setup.scr','رابط غير مشفّر','bad','غير آمن']]]};
+function mock(k){const [,rows]=D[k];const cats=Object.keys(D).map(x=>`<span class="chip${x===k?' on':''}">${D[x][0]}</span>`).join('');
+ return `<div class="wb"><i></i><i></i><i></i></div><div class="wt"><span style="color:var(--mut)">اختر الفئة</span>${cats}<span class="sb">ابحث…</span></div>`+
+ rows.map(r=>`<div class="mr"><div class="th" style="background:linear-gradient(135deg,#24424f,#4fd1c055)"></div><div>${r[0]}<small>${r[1]}</small></div><span class="bd ${r[2]}">${r[3]}</span></div>`).join('');}
+document.getElementById('hero-mock').innerHTML=mock('audio');
+document.getElementById('shots').innerHTML=Object.keys(D).map(k=>`<figure><div class="win">${mock(k)}</div><figcaption>فئة ${D[k][0]}</figcaption></figure>`).join('');
+</script>
+</body>
+</html>

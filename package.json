@@ -1,0 +1,20 @@
+{
+  "name": "raseef",
+  "productName": "رصيف",
+  "version": "1.0.0",
+  "description": "بحث وتحميل آمن للملفات مع تقييم أمان لكل مصدر",
+  "main": "main.js",
+  "author": "YOUR_NAME",
+  "license": "MIT",
+  "scripts": { "start": "electron .", "dist": "electron-builder" },
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.0.0" },
+  "build": {
+    "appId": "com.raseef.app",
+    "files": ["main.js", "preload.js", "src/**/*", "assets/**/*"],
+    "directories": { "buildResources": "build" },
+    "win": { "target": "nsis" },
+    "mac": { "target": "dmg" },
+    "linux": { "target": "AppImage" },
+    "publish": { "provider": "github" }
+  }
+}
